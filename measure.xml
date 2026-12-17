@@ -1,0 +1,164 @@
+<?xml version="1.0"?>
+<measure>
+  <schema_version>3.1</schema_version>
+  <name>add_sunspace_system</name>
+  <uid>ffc4ef8d-6cbf-4a98-af2c-1d920095466e</uid>
+  <version_id>c0fedcfc-f74e-4929-b745-954ea4a98270</version_id>
+  <version_modified>2026-11-29T16:40:43Z</version_modified>
+  <xml_checksum>F910B145</xml_checksum>
+  <class_name>AddSunspaceSystem</class_name>
+  <display_name>Add Sunspace System</display_name>
+  <description>Adds controlled cross-mixing between two zones and natural ventilation to the sunspace.</description>
+  <modeler_description>Starts harvesting near the scheduled heating setpoint and stops near the scheduled cooling setpoint; heat rejection is exclusive.</modeler_description>
+  <arguments>
+    <argument>
+      <name>sunspace_zone_name</name>
+      <display_name>Sunspace zone name</display_name>
+      <type>String</type>
+      <required>true</required>
+      <model_dependent>false</model_dependent>
+      <default_value>Sunspace 1</default_value>
+    </argument>
+    <argument>
+      <name>backspace_zone_name</name>
+      <display_name>Backspace zone name</display_name>
+      <type>String</type>
+      <required>true</required>
+      <model_dependent>false</model_dependent>
+      <default_value>Room 1</default_value>
+    </argument>
+    <argument>
+      <name>xmix_design_flow_cfm</name>
+      <display_name>Cross-mixing flow</display_name>
+      <type>Double</type>
+      <units>cfm</units>
+      <required>true</required>
+      <model_dependent>false</model_dependent>
+      <default_value>318</default_value>
+    </argument>
+    <argument>
+      <name>xmix_open_delta_c</name>
+      <display_name>Cross-mixing opening temperature difference</display_name>
+      <type>Double</type>
+      <units>C</units>
+      <required>true</required>
+      <model_dependent>false</model_dependent>
+      <default_value>3</default_value>
+    </argument>
+    <argument>
+      <name>xmix_close_delta_c</name>
+      <display_name>Cross-mixing closing temperature difference</display_name>
+      <type>Double</type>
+      <units>C</units>
+      <required>true</required>
+      <model_dependent>false</model_dependent>
+      <default_value>1</default_value>
+    </argument>
+    <argument>
+      <name>mix_heating_margin_c</name>
+      <display_name>Allow harvest to start this far above the heating setpoint or below</display_name>
+      <type>Double</type>
+      <units>C</units>
+      <required>true</required>
+      <model_dependent>false</model_dependent>
+      <default_value>1</default_value>
+    </argument>
+    <argument>
+      <name>mix_cooling_margin_c</name>
+      <display_name>Stop harvesting this far below the cooling setpoint</display_name>
+      <type>Double</type>
+      <units>C</units>
+      <required>true</required>
+      <model_dependent>false</model_dependent>
+      <default_value>0.5</default_value>
+    </argument>
+    <argument>
+      <name>vent_design_flow_cfm</name>
+      <display_name>Natural ventilation flow</display_name>
+      <type>Double</type>
+      <units>cfm</units>
+      <required>true</required>
+      <model_dependent>false</model_dependent>
+      <default_value>212</default_value>
+    </argument>
+    <argument>
+      <name>vent_min_sun_out_delta_c</name>
+      <display_name>Minimum sunspace-to-outdoor difference for heat rejection</display_name>
+      <type>Double</type>
+      <units>C</units>
+      <required>true</required>
+      <model_dependent>false</model_dependent>
+      <default_value>1</default_value>
+    </argument>
+  </arguments>
+  <outputs />
+  <provenances />
+  <tags>
+    <tag>Envelope.Form</tag>
+  </tags>
+  <attributes>
+    <attribute>
+      <name>Measure Type</name>
+      <value>EnergyPlusMeasure</value>
+      <datatype>string</datatype>
+    </attribute>
+    <attribute>
+      <name>Measure Language</name>
+      <value>Ruby</value>
+      <datatype>string</datatype>
+    </attribute>
+    <attribute>
+      <name>Intended Software Tool</name>
+      <value>OpenStudio Application</value>
+      <datatype>string</datatype>
+    </attribute>
+    <attribute>
+      <name>Intended Software Tool</name>
+      <value>Parametric Analysis Tool</value>
+      <datatype>string</datatype>
+    </attribute>
+  </attributes>
+  <files>
+    <file>
+      <filename>LICENSE.md</filename>
+      <filetype>md</filetype>
+      <usage_type>license</usage_type>
+      <checksum>CD7F5672</checksum>
+    </file>
+    <file>
+      <filename>README.md</filename>
+      <filetype>md</filetype>
+      <usage_type>readme</usage_type>
+      <checksum>3717C2EB</checksum>
+    </file>
+    <file>
+      <filename>README.md.erb</filename>
+      <filetype>erb</filetype>
+      <usage_type>readmeerb</usage_type>
+      <checksum>F1C26127</checksum>
+    </file>
+    <file>
+      <filename>.gitkeep</filename>
+      <filetype>gitkeep</filetype>
+      <usage_type>doc</usage_type>
+      <checksum>00000000</checksum>
+    </file>
+    <file>
+      <version>
+        <software_program>OpenStudio</software_program>
+        <identifier>3.11.0</identifier>
+        <min_compatible>3.11.0</min_compatible>
+      </version>
+      <filename>measure.rb</filename>
+      <filetype>rb</filetype>
+      <usage_type>script</usage_type>
+      <checksum>574E5FBC</checksum>
+    </file>
+    <file>
+      <filename>sunspace_with_ems_test.rb</filename>
+      <filetype>rb</filetype>
+      <usage_type>test</usage_type>
+      <checksum>8A3E3912</checksum>
+    </file>
+  </files>
+</measure>
